@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/openlicenses?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [name] (required) - The name of the open source license to get information about
+/// * [name] (required) - The name of the open source license to get information about. Accepts SPDX ids, full titles and common written forms (Apache 2.0, GPLv3, The MIT License), plus SPDX expressions like MIT OR Apache-2.0
 class OpenlicensesClient {
   final String apiKey;
   final String baseUrl;
