@@ -31,7 +31,11 @@ paths:
           schema:
             type: string
           required: true
-          description: The name of the open source license to get information about
+          description: >-
+            The name of the open source license to get information about.
+            Accepts SPDX ids, full titles and common written forms (Apache 2.0,
+            GPLv3, The MIT License), plus SPDX expressions like MIT OR
+            Apache-2.0
           example: MIT
       responses:
         '200':
