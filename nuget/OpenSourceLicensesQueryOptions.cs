@@ -11,7 +11,7 @@ namespace APIVerve.API.OpenSourceLicenses
     public class OpenSourceLicensesQueryOptions
     {
         /// <summary>
-        /// The name of the open source license to get information about
+        /// The name of the open source license to get information about. Accepts SPDX ids, full titles and common written forms (Apache 2.0, GPLv3, The MIT License), plus SPDX expressions like MIT OR Apache-2.0
         /// </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
