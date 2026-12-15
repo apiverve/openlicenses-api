@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_openlicenses: ^1.2.7
+  apiverve_openlicenses: ^1.2.8
 ```
 
 Then run:
@@ -58,6 +58,20 @@ void main() async {
     "legacy_ids": [
       "mit-license"
     ],
+    "permissions": [
+      "commercial-use",
+      "modifications",
+      "distribution",
+      "private-use"
+    ],
+    "conditions": [
+      "include-copyright"
+    ],
+    "limitations": [
+      "liability",
+      "warranty"
+    ],
+    "copyleft": "none",
     "license": "MIT",
     "name": "MIT License",
     "license_url": "https://opensource.org/licenses/MIT",
@@ -65,7 +79,8 @@ void main() async {
     "isOsiApproved": true,
     "compatibleDomains": [
       "software"
-    ]
+    ],
+    "spdx_id": "MIT"
   }
 }
 ```

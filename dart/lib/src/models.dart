@@ -60,24 +60,34 @@ class OpenlicensesData {
   bool? domainData;
   bool? domainSoftware;
   List<String>? legacyIds;
+  List<String>? permissions;
+  List<String>? conditions;
+  List<String>? limitations;
+  String? copyleft;
   String? license;
   String? name;
   String? licenseUrl;
   String? licenseStatus;
   bool? isOsiApproved;
   List<String>? compatibleDomains;
+  String? spdxId;
 
   OpenlicensesData({
     this.domainContent,
     this.domainData,
     this.domainSoftware,
     this.legacyIds,
+    this.permissions,
+    this.conditions,
+    this.limitations,
+    this.copyleft,
     this.license,
     this.name,
     this.licenseUrl,
     this.licenseStatus,
     this.isOsiApproved,
     this.compatibleDomains,
+    this.spdxId,
   });
 
   factory OpenlicensesData.fromJson(Map<String, dynamic> json) => OpenlicensesData(
@@ -85,12 +95,17 @@ class OpenlicensesData {
       domainData: json['domain_data'],
       domainSoftware: json['domain_software'],
       legacyIds: (json['legacy_ids'] as List?)?.cast<String>(),
+      permissions: (json['permissions'] as List?)?.cast<String>(),
+      conditions: (json['conditions'] as List?)?.cast<String>(),
+      limitations: (json['limitations'] as List?)?.cast<String>(),
+      copyleft: json['copyleft'],
       license: json['license'],
       name: json['name'],
       licenseUrl: json['license_url'],
       licenseStatus: json['license_status'],
       isOsiApproved: json['isOsiApproved'],
       compatibleDomains: (json['compatibleDomains'] as List?)?.cast<String>(),
+      spdxId: json['spdx_id'],
     );
 }
 
