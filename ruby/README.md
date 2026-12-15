@@ -79,6 +79,20 @@ client = APIVerve::Openlicenses::Client.new(
     "legacy_ids": [
       "mit-license"
     ],
+    "permissions": [
+      "commercial-use",
+      "modifications",
+      "distribution",
+      "private-use"
+    ],
+    "conditions": [
+      "include-copyright"
+    ],
+    "limitations": [
+      "liability",
+      "warranty"
+    ],
+    "copyleft": "none",
     "license": "MIT",
     "name": "MIT License",
     "license_url": "https://opensource.org/licenses/MIT",
@@ -86,7 +100,8 @@ client = APIVerve::Openlicenses::Client.new(
     "isOsiApproved": true,
     "compatibleDomains": [
       "software"
-    ]
+    ],
+    "spdx_id": "MIT"
   }
 }
 ```
