@@ -29,12 +29,17 @@ declare module '@apiverve/openlicenses' {
       domainData:        boolean | null;
       domainSoftware:    boolean | null;
       legacyIDS:         (null | string)[];
+      permissions:       (null | string)[];
+      conditions:        (null | string)[];
+      limitations:       (null | string)[];
+      copyleft:          null | string;
       license:           null | string;
       name:              null | string;
       licenseURL:        null | string;
       licenseStatus:     null | string;
       isOSIApproved:     boolean | null;
       compatibleDomains: (null | string)[];
+      spdxID:            null | string;
   }
 
   export default class openlicensesWrapper {
