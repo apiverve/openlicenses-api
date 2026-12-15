@@ -44,6 +44,18 @@ namespace APIVerve.API.OpenSourceLicenses
         [JsonProperty("legacy_ids")]
         public string[] LegacyIds { get; set; }
 
+        [JsonProperty("permissions")]
+        public string[] Permissions { get; set; }
+
+        [JsonProperty("conditions")]
+        public string[] Conditions { get; set; }
+
+        [JsonProperty("limitations")]
+        public string[] Limitations { get; set; }
+
+        [JsonProperty("copyleft")]
+        public string Copyleft { get; set; }
+
         [JsonProperty("license")]
         public string License { get; set; }
 
@@ -61,6 +73,9 @@ namespace APIVerve.API.OpenSourceLicenses
 
         [JsonProperty("compatibleDomains")]
         public string[] CompatibleDomains { get; set; }
+
+        [JsonProperty("spdx_id")]
+        public string SpdxId { get; set; }
     }
 
     public partial class Premium
